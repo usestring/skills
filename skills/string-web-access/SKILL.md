@@ -37,7 +37,7 @@ Go down this list and stop at the first step that works:
 
 This server takes that key as a bearer token, `Authorization: Bearer <key>`, or signs in through
 the client's MCP OAuth flow where it has one. A key can also be created at
-[portal.usestring.ai](https://portal.usestring.ai/api-keys).
+[portal.usestring.ai](https://portal.usestring.ai/api-keys?utm_source=skills).
 
 If the user's own code needs `STRING_API_KEY`, follow Path E of
 https://usestring.ai/agent-onboarding/SKILL.md to get one.
