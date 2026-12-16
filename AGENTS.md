@@ -16,7 +16,7 @@ every URL on a site, and POST/PUT/PATCH requests to a URL.
   or a key saved by `string login`. `string --help` lists the commands.
 - Hosted MCP server (streamable HTTP): `https://mcp.usestring.ai/v1/mcp`
 - Auth: an `Authorization: Bearer <String API key>` header, or the client's MCP OAuth flow where
-  it supports one. Get a key at [portal.usestring.ai](https://portal.usestring.ai).
+  it supports one. Get a key at [portal.usestring.ai](https://portal.usestring.ai/api-keys?utm_source=skills).
 - Per-client setup: [docs.usestring.ai/mcp/remote](https://docs.usestring.ai/mcp/remote)
 - Skills: `npx skills add usestring/skills`
 
